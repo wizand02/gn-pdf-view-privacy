@@ -15,7 +15,7 @@
 
 <h2>2. 기기 안에서만 처리·저장하는 정보</h2>
 <ul>
-<li>사용자가 연 PDF 파일의 내용은 기기 안에서 읽고 처리하며 개발자에게 전송하지 않습니다. 사용자가 직접 단어를 조회하거나 Gemini에 보내는 경우(3항)에만 해당 내용이 외부로 전송됩니다.</li>
+<li>사용자가 연 PDF 파일의 내용은 기기 안에서 읽고 처리하며 개발자에게 전송하지 않습니다. 사용자가 직접 단어를 조회하거나 AI 서비스(Gemini·Claude·ChatGPT)에 보내는 경우(3항)에만 해당 내용이 외부로 전송됩니다.</li>
 <li>최근 파일 목록, 북마크, 태그(하이라이트), 화면 설정(야간 모드 등)은 기기 내부 저장소에만 저장되며 앱을 삭제하면 함께 삭제됩니다.</li>
 <li>OCR(스캔 문서 글자 인식)과 내장 번역기의 영어→한국어 번역은 기기 안에서 실행됩니다. 내장 번역기로 번역하는 글은 외부로 전송되지 않습니다.</li>
 </ul>
@@ -24,7 +24,7 @@
 <ul>
 <li><b>번역 언어 모델 내려받기:</b> 처음 번역을 사용할 때 Google(ML Kit)에서 번역 모델을 내려받습니다. 이때 Google 서버와의 통신(IP 주소 등 통신 정보)이 발생하며, 이는 Google의 개인정보처리방침을 따릅니다.</li>
 <li><b>단어 조회:</b> 사용자가 단어를 길게 눌러 뜻을 조회하면, 조회한 단어 하나가 네이버 영어사전(en.dict.naver.com)으로 전송되어 결과를 받아옵니다. 이때 네이버에 통신 정보(IP 주소 등)가 전달될 수 있으며, 이는 네이버의 개인정보처리방침을 따릅니다. 단어 조회로는 문서의 다른 내용이 전송되지 않습니다.</li>
-<li><b>Gemini 번역(선택 기능):</b> 설정에서 번역 방식을 Gemini로 바꾸면 번역 창에 Google의 Gemini 웹페이지(gemini.google.com)가 열립니다. 사용자가 복사한 글자나 캡처한 이미지를 붙여넣거나 첨부해 보내거나, "Gemini 앱으로 보내기"를 누르면 그 내용이 Google로 전송됩니다. Gemini에 로그인하면 Google 계정 정보와 쿠키가 사용되며, 전송한 내용의 처리와 보관은 Google의 개인정보처리방침과 Gemini 앱 개인정보 보호 안내를 따릅니다. 이 기능은 기본적으로 꺼져 있습니다.</li>
+<li><b>AI 번역(선택 기능):</b> 설정에서 번역 방식을 AI로 바꾸고 모델(Gemini, Claude, ChatGPT)을 고르면 번역 창에 해당 서비스의 웹페이지(Google의 gemini.google.com, Anthropic의 claude.ai, OpenAI의 chatgpt.com)가 열립니다. 사용자가 복사한 글자나 캡처한 이미지를 붙여넣거나 첨부해 보내거나, "앱으로 보내기"를 누르면 그 내용이 선택한 서비스의 운영 회사(Google, Anthropic 또는 OpenAI)로 전송됩니다. 로그인하면 해당 계정 정보와 쿠키가 사용되며, 전송한 내용의 처리와 보관은 각 회사의 개인정보처리방침을 따릅니다. 이 기능은 기본적으로 꺼져 있습니다.</li>
 </ul>
 
 <h2>4. 권한</h2>
@@ -49,7 +49,7 @@
 
 <h2>2. Data processed and stored only on your device</h2>
 <ul>
-<li>The contents of the PDF files you open are read and processed on your device and are never sent to the developer. Content leaves your device only when you look up a word or send it to Gemini yourself (section 3).</li>
+<li>The contents of the PDF files you open are read and processed on your device and are never sent to the developer. Content leaves your device only when you look up a word or send it to an AI service (Gemini, Claude or ChatGPT) yourself (section 3).</li>
 <li>The recent-files list, bookmarks, tags (highlights) and display settings are stored in the app's private storage on your device and are removed when you uninstall the app.</li>
 <li>OCR (reading scanned pages) and the built-in English-to-Korean translator run on your device. Text translated with the built-in translator is not sent anywhere.</li>
 </ul>
@@ -58,7 +58,7 @@
 <ul>
 <li><b>Translation model download:</b> the first time you use translation, the app downloads a language model from Google (ML Kit). This involves ordinary network communication with Google (such as your IP address) and is governed by Google's privacy policy.</li>
 <li><b>Word lookup:</b> when you long-press a word to see its meaning, that single word is sent to the Naver English dictionary (en.dict.naver.com) to fetch the result. Network information such as your IP address may be visible to Naver, under Naver's privacy policy. Word lookup sends no other part of your document.</li>
-<li><b>Gemini translation (optional):</b> if you choose Gemini as the translation method in settings, the translation pane opens Google's Gemini web page (gemini.google.com). Text or captured images that you paste or attach and submit there, or send with "Send to the Gemini app", are sent to Google. If you sign in, your Google account and cookies are used, and what you send is handled under Google's privacy policy and the Gemini Apps privacy notice. This feature is off by default.</li>
+<li><b>AI translation (optional):</b> if you choose AI as the translation method in settings and pick a model (Gemini, Claude or ChatGPT), the translation pane opens that service's web page (gemini.google.com by Google, claude.ai by Anthropic, chatgpt.com by OpenAI). Text or captured images that you paste or attach and submit there, or send with "Send to app", are sent to the company behind the model you chose (Google, Anthropic or OpenAI). If you sign in, your account and cookies are used, and what you send is handled under that company's privacy policy. This feature is off by default.</li>
 </ul>
 
 <h2>4. Permissions</h2>
